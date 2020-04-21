@@ -2,7 +2,6 @@
 
 ![dms 架构图](https://user-images.githubusercontent.com/7439290/69144856-4182f700-0b07-11ea-89f5-2c1ff582fb4d.png)
 
-
 # dms-elector
 
 ## 配置文件
